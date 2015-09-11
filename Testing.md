@@ -1,0 +1,1 @@
+Butte Skier uses the Jasmine testing framework to run its angularjs test suite. To run, simply 'rake jasmine' from the command line.
