@@ -14,4 +14,5 @@ restart the workers:
 `rake resque:work`  
 
 To view the schedule que:  
+`resque-web -L`  
 www.butteskier.com/resque/overview
